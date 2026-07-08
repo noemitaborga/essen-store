@@ -1,0 +1,23 @@
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  background: #403e3e;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,.35);
+}
+
+.container h1 {
+  color: #c0392b;
+  margin-bottom: 20px;
+}
+
+.container h3 {
+  margin-top: 20px;
+  color: #e7c15d;
+}
+
+.container p {
+  line-height: 1.6;
+}
